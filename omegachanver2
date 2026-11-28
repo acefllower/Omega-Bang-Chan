@@ -1,5 +1,5 @@
 #header {
-  background-image: url("https://64.media.tumblr.com/f81bea042449c67bd36f2bc1bba92cb9/3115a309eed1994d-60/s2048x3072/36c4b79985c75efd0d123a3fb2f5359cc4eee22a.png");
+  background-image: url("https://64.media.tumblr.com/4cb746c6d178ac7db2a193070179a163/fcdad6f3828a62df-d0/s1280x1920/86822e2bd4f4819c6a8359ce13279b73f64cdfaa.png");
   background-repeat: no-repeat;
   background-position: center 0%;
   background-size: contain;
@@ -19,12 +19,12 @@
 }
 
 #outer.wrapper {
-  background: #27222B;
-  background-image: url("https://64.media.tumblr.com/ed01a95961d9334642d9b08c98eb6a55/7a0b99520f827db7-e0/s1280x1920/3c906b4288cd5b37d22176c76dcd08735dc734a4.jpg");
+  background: #080808;
+  background-image: url("https://64.media.tumblr.com/4b550551bdaa5c6db7001a71c119425f/fcdad6f3828a62df-79/s1280x1920/9f87576ad3d395c142fadee52f066c9971aeef5d.png");
   background-size: 16% auto;
   background-repeat: repeat;
   background-position: center top;
-  color: #E6DBED;
+  color: #F0F0F0;
 }
 
 #inner.wrapper {
@@ -36,11 +36,11 @@
 .listbox .index,
 .work.own,
 .thread .even {
-  background: #170A21;
+  background: #080808;
 }
 
 #main .heading {
-  color: #E6DBED !important;
+  color: #F0F0F0 !important;
 }
 
 #header .heading {
@@ -51,7 +51,7 @@
 }
 
 #header .primary {
-  background: #27222B;
+  background: #171717;
 }
 
 #header .logo,
@@ -60,13 +60,13 @@
 }
 
 #header .heading a {
-  color: #E6DBED;
+  color: #F0F0F0;
   margin-left: 0;
 }
 
 .event .userstuff {
-  background: #39323F;
-  border: 1px solid #E6DBED;
+  background: #202020;
+  border: 1px solid #484848;
 }
 
 .filtering .filters #leave_filters {
@@ -77,18 +77,18 @@
 }
 
 #main a {
-  color: #E6DCF2;
+  color: #F0F0F0;
 }
 
 #greeting a.dropdown-toggle,
 #header .actions a {
-  color: #E6DBED !important;
+  color: #F0F0F0 !important;
 }
 
 #greeting .menu,
 #header .dropdown .menu,
 #header .dropdown:hover a {
-  background: #27222B;
+  background: #171717;
 }
 
 span.submit.actions input.button {
@@ -101,17 +101,17 @@ span.submit.actions input.button {
 
 #header #search .text,
 .search [role="tooltip"] {
-  background: #27222B;
-  color: #E6DBED !important;
-  border: 1px solid #27222B;
+  background: #171717;
+  color: #F0F0F0 !important;
+  border: 1px solid #171717;
 }
 
 form.search input[type=text],
 form.search input[type=submit],
 .autocomplete div.dropdown ul {
-  background: #27222B !important;
+  background: #171717 !important;
   border: none;
-  color: #E6DBED;
+  color: #F0F0F0;
 }
 
 #header #search .text {
@@ -128,8 +128,8 @@ ul.notes,
 .kudos_error,
 .alert.flash,
 .comment {
-  color: #E6DBED;
-  background: #27222B;
+  color: #F0F0F0;
+  background: #171717;
   border: none;
 }
 
@@ -142,38 +142,38 @@ ul.notes a,
 .comment_error a,
 .kudos_error a,
 .alert.flash a {
-  color: #E6DBED;
+  color: #F0F0F0;
   font-weight: bold;
 }
 
 .splash .module h3 {
-  color: #E6DBED;
-  border-bottom: 2px solid #E6DBED;
+  color: #F0F0F0;
+  border-bottom: 2px solid #484848;
 }
 
 .splash .favorite li:nth-of-type(2n+1) a,
 .splash .favorite li:nth-of-type(2n+2) a {
-  color: #E6DBED;
-  background: #27222B;
+  color: #F0F0F0;
+  background: #171717;
 }
 
 .splash .favorite li:nth-of-type(2n+1) a:hover,
 .splash .favorite li:nth-of-type(2n+2) a:hover {
-  color: #27222B;
+  color: #F0F0F0;
   font-weight: bold;
   font-variant: small-caps;
-  background: #E6DBED;
+  background: #303030;
 }
 
 #footer {
-  background: #29252E;
-  color: #E6DBED;
-  border-top: 3px solid #E6DBED;
+  background: #171717;
+  color: #F0F0F0;
+  border-top: 3px solid #484848;
 }
 
 #footer a,
 #footer .heading {
-  color: #E6DBED;
+  color: #F0F0F0;
 }
 
 .actions a,
@@ -188,41 +188,41 @@ input[type="submit"],
 ul.navigation.actions li a,
 .action:link,
 .actions a:link {
-  background: #39323F;
-  border: 1px solid #E6DBED;
-  color: #E6DBED;
+  background: #303030;
+  border: 1px solid #484848;
+  color: #F0F0F0;
   border-radius: 5px;
 }
 
 .current,
 #dashboard .current {
-  background: #27222B !important;
-  color: #E6DBED !important;
+  background: #171717 !important;
+  color: #F0F0F0 !important;
   border-radius: 5px;
 }
 
 #dashboard.own {
-  border-top: 5px solid #E6DBED;
-  border-bottom: 5px solid #E6DBED;
+  border-top: 5px solid #484848;
+  border-bottom: 5px solid #484848;
 }
 
 #dashboard a:hover {
-  background: #27222B;
-  color: #E6DBED !important;
+  background: #171717;
+  color: #F0F0F0 !important;
 }
 
 #dashboard a {
-  color: #E6DBED;
+  color: #F0F0F0;
 }
 
 dl.meta {
-  border: 1px solid #E6DBED;
+  border: 1px solid #484848;
 }
 
 .listbox .index,
 .listbox,
 fieldset fieldset.listbox {
-  background: #27222B;
+  background: #171717;
 }
 
 form dl,
@@ -238,66 +238,66 @@ select:focus,
 textarea,
 span.symbol.question,
 .own {
-  background: #27222B !important;
-  color: #E6DBED !important;
-  border: 1px solid #E6DBED;
+  background: #171717 !important;
+  color: #F0F0F0 !important;
+  border: 1px solid #484848;
 }
 
 .autocomplete li.added,
 .post .meta dd ul li.added,
 label,
 label.required {
-  color: #E6DBED;
+  color: #F0F0F0;
 }
 
 span.delete {
-  background: #27222B;
+  background: #171717;
 }
 
 span.delete a {
-  color: #E6DCF2;
+  color: #F0F0F0;
   font-weight: bold;
 }
 
 .delete a,
 span.delete {
-  box-shadow: -1px -1px 2px rgba(255,255,255.25);
+  box-shadow: -1px -1px 2px rgba(220,232,245,.18);
 }
 
 .ui-sortable li,
 .dynamic form,
 div.dynamic {
-  background: #27222B;
-  border: 1px solid #E6DBED;
+  background: #171717;
+  border: 1px solid #484848;
 }
 
 .dropdown {
-  background: #27222B;
+  background: #171717;
 }
 
 form.verbose legend,
 .verbose form legend {
-  background: #27222B;
-  color: #E6DBED;
+  background: #171717;
+  color: #F0F0F0;
 }
 
 li.blurb {
-  border: 1px solid #E6DBED;
+  border: 1px solid #484848;
 }
 
 .draft {
-  background: #27222B;
-  color: #E6DBED;
+  background: #171717;
+  color: #F0F0F0;
 }
 
 #header h2,
 .draft .wrapper {
-  background: #27222B;
-  border: 1px solid #E6DBED;
+  background: #171717;
+  border: 1px solid #484848;
 }
 
 #stat_chart svg {
-  filter: invert(90%) sepia(80%) brightness(65%) hue-rotate(5deg) saturate(90%);
+  filter: invert(90%) sepia(20%) saturate(500%) hue-rotate(175deg) brightness(85%);
 }
 
 .reading h4.viewed,
@@ -305,59 +305,59 @@ dl.index dd,
 table,
 th,
 dt.child {
-  background: #27222B;
+  background: #171717;
 }
 
 #modal,
 span.replied {
-  background: #27222B;
-  color: #E6DBED;
-  border: 2px solid #E6DBED;
+  background: #171717;
+  color: #F0F0F0;
+  border: 2px solid #484848;
 }
 
 .thread .even {
-  background: #39323F;
+  background: #303030;
 }
 
 .unread,
 span.unread {
-  background: #27222B;
-  color: #E6DBED;
+  background: #171717;
+  color: #F0F0F0;
 }
 
 .relationships .tag,
 .work .relationships a.tag,
 dd.relationship.tags a {
   background: none;
-  color: #C7B0D8 !important;
+  color: #C0C0C0 !important;
   font-weight: bold;
 }
 
 .blurb h4 a:visited {
-  color: #9A86A8 !important;
+  color: #C0C0C0 !important;
 }
 
 #main a:hover {
-  background: #27222B;
-  color: #E6DBED;
+  background: #171717;
+  color: #F0F0F0;
 }
 
 .statistics .index li:nth-of-type(2n) {
-  background: #27222B;
+  background: #171717;
 }
 
 #header #search .text,
 form.search input[type=text],
 form.search input[type=submit],
 .autocomplete div.dropdown ul {
-  background: #27222B !important;
-  color: #E6DBED !important;
-  border: 1px solid #58505F;
+  background: #171717 !important;
+  color: #F0F0F0 !important;
+  border: 1px solid #484848;
 }
 
 h4.heading.byline {
-  background: #27222B;
-  color: #E6DBED;
+  background: #171717;
+  color: #F0F0F0;
 }
 
 #header form.search input[type="submit"] {
@@ -398,7 +398,7 @@ th,
 .javascript .work.navigation .download .secondary,
 .thread .even,
 .ui-datepicker tr:hover {
-  background: #27222B;
+  background: #171717;
 }
 
 #header a:visited,
@@ -413,7 +413,7 @@ th,
 .heading,
 .group .heading,
 .filters dt a:hover {
-  color: #E6DBED;
+  color: #F0F0F0;
 }
 
 body,
@@ -456,7 +456,7 @@ div.dynamic,
 }
 
 .dashboard .group .group {
-  border: 0.1px solid #8E7E9C !important;
+  border: 0.1px solid #484848 !important;
 }
 
 #header .primary {
@@ -464,7 +464,7 @@ div.dynamic,
 }
 
 .filters .expander {
-  color: #E6DBED !important;
+  color: #F0F0F0 !important;
   font-weight: bold;
 }
 
@@ -475,16 +475,11 @@ a.tag[href*="Bang%20Chanhun"] {
 
 a.tag[href*="Bang%20Chan"]::before,
 a.tag[href*="Bang%20Chanhun"]::before {
-  content: "♡ ";
-}
-
-a.tag[href*="Lee%20Minho"]::before,
-a.tag[href*="Lee%20Know"]::before {
-  content: "♡ ";
+  content: "🐺 ";
 }
 
 .javascript {
-  background: #170A21;
+  background: #080808;
 }
 
 #footer a[href*="skin_id"],
@@ -494,16 +489,16 @@ a.tag[href*="Lee%20Know"]::before {
 #footer a[href*="snow"],
 #footer a[href*="low-vision"],
 #footer a[href*="low_vision"] {
-  color: #E6DBED !important;
-  -webkit-text-fill-color: #E6DBED !important;
+  color: #F0F0F0 !important;
+  -webkit-text-fill-color: #F0F0F0 !important;
 }
 
 #footer .module.group form.button_to button,
 #footer .module.group form.button_to button:hover,
 #footer .module.group form.button_to button:focus,
 #footer .module.group form.button_to button:active {
-  color: #E6DBED !important;
-  -webkit-text-fill-color: #E6DBED !important;
+  color: #F0F0F0 !important;
+  -webkit-text-fill-color: #F0F0F0 !important;
 }
 
 .bookmark,
@@ -514,9 +509,9 @@ li.bookmark,
 #bookmark-form .wrapper,
 .bookmark .userstuff,
 .bookmark .meta {
-  background-color: #27222B !important;
-  border-color: #8E7E9C !important;
-  color: #E6DBED !important;
+  background-color: #171717 !important;
+  border-color: #484848 !important;
+  color: #F0F0F0 !important;
   box-shadow: none !important;
 }
 
@@ -531,7 +526,7 @@ li.bookmark,
 .bookmark a:visited,
 #bookmark-form label,
 #bookmark-form legend {
-  color: #E6DBED !important;
+  color: #F0F0F0 !important;
 }
 
 #main li.bookmark,
@@ -540,17 +535,17 @@ li.bookmark,
 #main li.bookmark.blurb,
 #main .bookmark .wrapper,
 #main .bookmark .header {
-  border: 1px solid #8E7E9C !important;
+  border: 1px solid #484848 !important;
   outline: none !important;
   box-shadow: none !important;
-  background-color: #27222B !important;
+  background-color: #171717 !important;
 }
 
 #main .bookmark .meta,
 #main .bookmark .notes,
 #main .bookmark .user,
 #main .bookmark .tags {
-  border-color: #8E7E9C !important;
+  border-color: #484848 !important;
   background-color: transparent !important;
 }
 
@@ -559,16 +554,16 @@ li.bookmark,
 #bookmark_form_placement #bookmark-form,
 #bookmark_form_placement #bookmark-form.post.bookmark,
 #bookmark_form_placement #bookmark-form form {
-  background: #27222B !important;
-  border: 1px solid #8E7E9C !important;
+  background: #171717 !important;
+  border: 1px solid #484848 !important;
   outline: none !important;
   box-shadow: none !important;
 }
 
 #bookmark_form_placement #bookmark-form h3 {
-  color: #E6DBED !important;
-  background: #27222B !important;
-  border-color: #8E7E9C !important;
+  color: #F0F0F0 !important;
+  background: #171717 !important;
+  border-color: #484848 !important;
 }
 
 #main ul.work.navigation.actions li.bookmark,
@@ -612,52 +607,52 @@ ul.actions li.bookmark {
 
 #header #search input#site_search {
   margin: 0 !important;
-  height: 1.4em !important;
+  height: 1em !important;
   vertical-align: middle !important;
 }
 
 .bookmark .tags a.tag,
 .bookmark .freeform.tags a {
-  color: #E6DCF2 !important;
+  color: #F0F0F0 !important;
 }
 
 .bookmark .required-tags,
 .bookmark .warnings a,
 .bookmark .warning.tags a {
-  color: #E6DCF2 !important;
+  color: #F0F0F0 !important;
 }
 
 .bookmark a,
 .bookmark a:visited {
-  color: #E6DBED;
+  color: #F0F0F0;
 }
 
 .bookmark .heading a,
 .bookmark h4 a {
-  color: #E6DCF2 !important;
+  color: #F0F0F0 !important;
 }
 
 .bookmark .byline,
 .bookmark .byline a,
 .bookmark h5 a {
-  color: #E6DCF2 !important;
+  color: #F0F0F0 !important;
 }
 
 .bookmark .relationships a.tag,
 .bookmark .relationship a,
 .bookmark dd.relationship.tags a {
-  color: #C7B0D8 !important;
+  color: #C0C0C0 !important;
 }
 
 .bookmark .freeform.tags a,
 .bookmark .tags a.tag {
-  color: #E6DCF2 !important;
+  color: #F0F0F0 !important;
 }
 
 .bookmark .required-tags,
 .bookmark .warnings a,
 .bookmark .warning.tags a {
-  color: #E6DCF2 !important;
+  color: #F0F0F0 !important;
 }
 
 .bookmark li.relationships a,
@@ -665,8 +660,8 @@ ul.actions li.bookmark {
 .bookmark dd.relationship.tags a,
 .bookmark ul.relationships li a,
 .bookmark .relationship a {
-  color: #C7B0D8 !important;
-  -webkit-text-fill-color: #C7B0D8 !important;
+  color: #C0C0C0 !important;
+  -webkit-text-fill-color: #C0C0C0 !important;
 }
 
 #main.chapters-show .work.navigation.actions li.subscribe,
@@ -677,14 +672,14 @@ ul.actions li.bookmark {
 }
 
 #main.chapters-show .work.navigation.actions li.subscribe form#new_subscription input {
-  background: #39323F !important;
-  color: #E6DBED !important;
-  border: 1px solid #E6DBED !important;
+  background: #303030 !important;
+  color: #F0F0F0 !important;
+  border: 1px solid #484848 !important;
   box-shadow: none !important;
 }
 
 #outer {
-  font-size: 16px;
+  font-size: 14px;
 }
 
 #header #greeting {
@@ -693,4 +688,28 @@ ul.actions li.bookmark {
   right: 10px;
   z-index: 10;
   background: transparent;
+}
+
+#header .primary li.search,
+#header #search,
+#header #search fieldset,
+#header #search p,
+#header form.search {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+#header #search input#site_search,
+#header #search .text {
+  background: #171717 !important;
+  border: 1px solid #484848 !important;
+  border-radius: 30px !important;
+  box-shadow: none !important;
+}
+
+#header .primary {
+  border-bottom: 1px solid #484848 !important;
+  box-shadow: none !important;
 }
